@@ -1,16 +1,27 @@
-# OpenTraceTrack
-
-<!-- posters:start -->
-<p align="center">
-  <img src="docs/posters/android.png" alt="OpenTraceTrack – Android" width="460">
-</p>
-
-<p align="center"><a href="https://redzikowski.com/portfolio/opentracetrack">redzikowski.com/portfolio/opentracetrack</a></p>
-<!-- posters:end -->
+<!-- header:start -->
+<h1 align="center">OpenTraceTrack</h1>
 
 <p align="center">
-  <img src="artwork/open-trace-track-mark.png" alt="OpenTraceTrack" width="176" />
+  <a href="https://redzikowski.com/portfolio/opentracetrack"><img src="docs/readme/icon.png" alt="OpenTraceTrack" width="128" height="128"></a>
 </p>
+
+<p align="center">
+  <strong>Prędkościomierz z HUD-em jak w samolocie i rejestrator tras, który dzieli przejazd na środki transportu.</strong><br>
+  <em>An aircraft-style HUD speedometer and a track recorder that splits a journey by mode of transport.</em>
+</p>
+
+<p align="center">
+  <a href="https://redzikowski.com/portfolio/opentracetrack"><img alt="download" src="https://img.shields.io/github/v/release/BlackSingularities/OpenTraceTrack?label=download&color=fe7d37&filter=v*"></a>
+  <a href="https://buycoffee.to/adamredzikowski"><img alt="support buycoffee.to" src="https://img.shields.io/badge/support-buycoffee.to-ff5f5f"></a>
+  <img alt="Android 10+" src="https://img.shields.io/badge/Android-10%2B-34A853">
+</p>
+
+<p align="center">
+  <img src="docs/readme/screenshot-1.webp" alt="HUD i mapa podczas nagrywania trasy" width="260">
+  <img src="docs/readme/screenshot-2.webp" alt="Statystyki tras i rekordy" width="260">
+  <img src="docs/readme/screenshot-3.webp" alt="OpenTraceTrack – Przesiadki (Android)" width="260">
+</p>
+<!-- header:end -->
 
 **Prędkościomierz z HUD-em jak w samolocie i rejestrator tras GPS dla Androida** – nagrywa przejazd z podziałem na środki transportu i zapisuje go w uniwersalnym GPX, który otworzysz w Stravie, Garmin Connect, Komoot, OsmAnd czy QGIS.
 
@@ -143,3 +154,13 @@ MIT. Mapy: © OpenStreetMap contributors, CARTO, OpenFreeMap. Silnik map: [MapLi
 **Projekt i wykonanie: [redzikowski.com](https://redzikowski.com)**
 
 <a href="https://buycoffee.to/adamredzikowski" target="_blank"><img src="https://buycoffee.to/static/img/share/share-button-dark--pl.png" style="width: 351px; height: 92px" width="351" height="92" alt="Postaw kawę dla adamredzikowski na buycoffee.to"></a>
+
+## Plakaty
+
+<!-- posters:start -->
+<p align="center">
+  <img src="docs/posters/android.png" alt="OpenTraceTrack – Android" width="460">
+</p>
+
+<p align="center"><a href="https://redzikowski.com/portfolio/opentracetrack">redzikowski.com/portfolio/opentracetrack</a></p>
+<!-- posters:end -->
