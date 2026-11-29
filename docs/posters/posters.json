@@ -11,13 +11,63 @@
       "title": "Każda trasa, *każdym środkiem*",
       "lead": "Prędkościomierz z lotniczym HUD-em i rejestrator, który dzieli przejazd na rower, tramwaj, pociąg i 11 innych środków transportu.",
       "shots": [
-        { "src": "../screenshots/android/01-nagrywanie.png", "caption": "HUD" },
-        { "src": "../screenshots/android/02-przesiadka.png", "caption": "Przesiadki" },
-        { "src": "../screenshots/android/03-trasy.png", "caption": "Trasy" },
-        { "src": "../screenshots/android/04-statystyki.png", "caption": "Statystyki" }
+        {
+          "src": "../screenshots/android/01-nagrywanie.png",
+          "caption": "HUD"
+        },
+        {
+          "src": "../screenshots/android/02-przesiadka.png",
+          "caption": "Przesiadki"
+        },
+        {
+          "src": "../screenshots/android/03-trasy.png",
+          "caption": "Trasy"
+        },
+        {
+          "src": "../screenshots/android/04-statystyki.png",
+          "caption": "Statystyki"
+        }
       ],
-      "features": ["lotniczy HUD", "odbicie na szybie", "14 środków transportu", "mapa cieplna tras", "eksport GPX, KML, CSV", "import GPX"],
-      "meta": "Android 10 lub nowszy"
+      "features": [
+        "lotniczy HUD",
+        "odbicie na szybie",
+        "14 środków transportu",
+        "mapa cieplna tras",
+        "eksport GPX, KML, CSV",
+        "import GPX"
+      ],
+      "meta": "Android 10 lub nowszy",
+      "en": {
+        "file": "android-en.png",
+        "title": "Every trip, *every mode*",
+        "lead": "A speedometer with an aircraft-style HUD and a logger that splits a journey into bike, tram, train and 11 other modes of transport.",
+        "features": [
+          "aircraft-style HUD",
+          "windscreen reflection",
+          "14 modes of transport",
+          "route heat map",
+          "GPX, KML, CSV export",
+          "GPX import"
+        ],
+        "meta": "Android 10 or newer",
+        "shots": [
+          {
+            "caption": "HUD"
+          },
+          {
+            "caption": "Changes"
+          },
+          {
+            "caption": "Trips"
+          },
+          {
+            "caption": "Statistics"
+          }
+        ]
+      }
     }
-  ]
+  ],
+  "en": {
+    "label": "speedometer with a HUD · trip logger"
+  }
 }
