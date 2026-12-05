@@ -195,6 +195,7 @@
     <string name="kontakt">Contact</string>
     <string name="postaw_kawe">Buy me a coffee</string>
     <string name="wesprzyj_rozwoj_na_buycoffee_to">Support development on buycoffee.to</string>
+    <string name="wesprzyj_rozwoj_przez_paypal">Support development via PayPal</string>
     <string name="opentracetrack_x_licencja_mit_mapy_openstree">OpenTraceTrack {0} · MIT licence · maps © OpenStreetMap, CARTO, OpenFreeMap</string>
     <string name="zamknij">Close</string>
     <string name="s_7_dni">7 days</string>

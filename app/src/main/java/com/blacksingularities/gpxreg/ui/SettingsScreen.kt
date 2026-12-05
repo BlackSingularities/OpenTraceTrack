@@ -29,6 +29,7 @@ import androidx.compose.material.icons.rounded.Backup
 import androidx.compose.material.icons.rounded.BatterySaver
 import androidx.compose.material.icons.rounded.Code
 import androidx.compose.material.icons.rounded.LocalCafe
+import androidx.compose.material.icons.rounded.Payments
 import androidx.compose.material.icons.rounded.Person
 import androidx.compose.material.icons.rounded.Compress
 import androidx.compose.material.icons.rounded.FileUpload
@@ -345,6 +346,7 @@ fun SettingsScreen(vm: AppViewModel) {
                         SettingRow(com.blacksingularities.gpxreg.feedback.FeedbackText.entryTitle, com.blacksingularities.gpxreg.feedback.FeedbackText.entrySubtitle, Icons.Rounded.BugReport) { open() }
                     }
                     SettingRow(tr(R.string.postaw_kawe), tr(R.string.wesprzyj_rozwoj_na_buycoffee_to), Icons.Rounded.LocalCafe) { platform.openUrl("https://buycoffee.to/adamredzikowski") }
+                    SettingRow("PayPal", tr(R.string.wesprzyj_rozwoj_przez_paypal), Icons.Rounded.Payments) { platform.openUrl("https://paypal.me/AdamRedzikowski") }
                 }
                 Text(
                     tr(R.string.opentracetrack_x_licencja_mit_mapy_openstree, BuildConfig.VERSION_NAME),
