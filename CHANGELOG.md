@@ -1,3 +1,7 @@
+## 1.2.3
+
+- Obok „Postaw kawę” jest teraz także link PayPal do wsparcia rozwoju.
+
 ## 1.2.2
 
 - Naprawione zamykanie się aplikacji przy starcie nagrywania na Androidzie 10 i 11 (powiadomienie usługi w tle korzystało z funkcji dostępnej dopiero od Androida 12).
